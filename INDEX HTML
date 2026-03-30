@@ -1,0 +1,9 @@
+AdityaTradersWebsite/
+│
+├── index.html          # Main website file (the code I gave you)
+├── style.css           # Optional separate CSS file if you want to keep styles outside HTML
+├── images/             # Folder for all images
+│   ├── banner.jpg      # Hero banner image (trucks, sand piles, etc.)
+│   ├── sand.jpg        # Product image for sand
+│   └── stone.jpg       # Product image for crushed stone
+└── README.txt          # Notes about the project (optional)
